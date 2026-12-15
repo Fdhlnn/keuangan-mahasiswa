@@ -28,6 +28,9 @@ Project ini dibuat sebagai penerapan konsep dasar pemrograman menggunakan bahasa
 ```text
 keuangan-mahasiswa/
 │
+├── docs/
+│   └── flowchart.png
+│
 └── main.go
 ```
 
@@ -36,13 +39,13 @@ keuangan-mahasiswa/
 **1. Clone Repository**
 
 ```bash
-git https://github.com/Fdhlnn/praktek_bkpp.git
+git https://github.com/Fdhlnn/keuangan-mahasiswa.git
 ```
 
 **2. Masuk ke Folder Project**
 
 ```bash
-cd praktek_bkpp
+cd keuangan-mahasiswa
 ```
 
 **3. Jalankan Program**
