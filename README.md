@@ -62,6 +62,69 @@ program Keuangan Mahasiswa.
 ![Flowchart Keuangan Mahasiswa](docs/flowchart.png)
 
 
+## Kamus Data
+
+| Variabel | Tipe Data | Keterangan |
+|---|---|---|
+| `saldo` | Integer | Menyimpan jumlah saldo keuangan mahasiswa, dengan nilai awal 0. |
+| `nominal` | Integer | Menyimpan nominal pemasukan atau pengeluaran yang dimasukkan pengguna. |
+| `pilihan` | Integer | Menyimpan pilihan menu yang dimasukkan pengguna (1–4). |
+
+## Pseudocode
+
+Berikut merupakan pseudocode dari program Keuangan Mahasiswa:
+
+```text
+START
+
+    saldo = 0
+    pilihan = 0
+
+    WHILE pilihan != 4 DO
+
+        OUTPUT menu
+        INPUT pilihan
+
+        IF pilihan == 1 THEN
+            OUTPUT "Masukkan pemasukan"
+            INPUT nominal
+
+            IF nominal > 0 THEN
+                saldo = saldo + nominal
+                OUTPUT "Pemasukan berhasil ditambahkan!"
+            ELSE
+                OUTPUT "Nominal tidak valid!"
+            END IF
+
+        ELSE IF pilihan == 2 THEN
+            OUTPUT "Masukkan pengeluaran"
+            INPUT nominal
+
+            IF nominal <= 0 THEN
+                OUTPUT "Nominal tidak valid!"
+            ELSE IF nominal > saldo THEN
+                OUTPUT "Saldo tidak mencukupi!"
+            ELSE
+                saldo = saldo - nominal
+                OUTPUT "Pengeluaran berhasil dicatat!"
+            END IF
+
+        ELSE IF pilihan == 3 THEN
+            OUTPUT "Saldo Saat Ini"
+            OUTPUT saldo
+
+        ELSE IF pilihan == 4 THEN
+            OUTPUT "Terima kasih telah menggunakan program!"
+
+        ELSE
+            OUTPUT "Pilihan tidak valid!"
+        END IF
+
+    END WHILE
+
+END
+```
+
 ## Tampilan Menu
 
 ```text
