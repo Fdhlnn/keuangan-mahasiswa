@@ -3,9 +3,9 @@
 Program sederhana berbasis Command Line Interface (CLI) yang dikembangkan menggunakan bahasa pemrograman Go (Golang) untuk membantu mahasiswa mencatat pemasukan dan pengeluaran serta memantau saldo keuangan.
 
 ## Anggota
-Fadhlan Aghnatan - 110022600116
-Muhammad Afgan Taufik Azahran - 110022600160
-Muhammad Afnan Yasir Alkautsar - 110022600103
+- Fadhlan Aghnatan - 110022600116
+- Muhammad Afgan Taufik Azahran - 110022600160
+- Muhammad Afnan Yasir Alkautsar - 110022600103
 
 ## Deskripsi
 
