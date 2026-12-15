@@ -2,6 +2,11 @@
 
 Program sederhana berbasis Command Line Interface (CLI) yang dikembangkan menggunakan bahasa pemrograman Go (Golang) untuk membantu mahasiswa mencatat pemasukan dan pengeluaran serta memantau saldo keuangan.
 
+## Anggota
+Fadhlan Aghnatan - 110022600116
+Muhammad Afgan Taufik Azahran - 110022600160
+Muhammad Afnan Yasir Alkautsar - 110022600103
+
 ## Deskripsi
 
 Keuangan Mahasiswa merupakan mini project yang bertujuan untuk membantu mahasiswa mengelola keuangan sehari-hari melalui terminal. Program ini memungkinkan pengguna untuk menambahkan pemasukan, mencatat pengeluaran, dan melihat saldo yang tersedia.
